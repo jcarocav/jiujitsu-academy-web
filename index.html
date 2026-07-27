@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>055 - Academia de Jiu-Jitsu Brasileño — Punta Arenas</title>
+<meta name="description" content="Clases de Jiu-Jitsu Brasileño (BJJ) para niños, jóvenes y adultos en Punta Arenas. Primera clase de prueba sin costo. Agenda por WhatsApp.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://[tudominio].cl/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="055 - Academia de Jiu-Jitsu Brasileño">
+<meta property="og:title" content="055 - Academia de Jiu-Jitsu Brasileño — Punta Arenas">
+<meta property="og:description" content="Clases de Jiu-Jitsu Brasileño (BJJ) para niños, jóvenes y adultos en Punta Arenas. Primera clase de prueba sin costo.">
+<meta property="og:url" content="https://[tudominio].cl/">
+<meta property="og:image" content="https://[tudominio].cl/og-image.jpg">
+<meta property="og:locale" content="es_CL">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="055 - Academia de Jiu-Jitsu Brasileño — Punta Arenas">
+<meta name="twitter:description" content="Clases de Jiu-Jitsu Brasileño (BJJ) para niños, jóvenes y adultos en Punta Arenas.">
+<meta name="twitter:image" content="https://[tudominio].cl/og-image.jpg">
+
+<!-- Datos estructurados: negocio local tipo gimnasio/academia deportiva -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExerciseGym",
+  "name": "055 - Academia de Jiu-Jitsu Brasileño",
+  "description": "Escuela de Jiu-Jitsu Brasileño (BJJ) para niños, jóvenes y adultos en Punta Arenas, Chile.",
+  "url": "https://[tudominio].cl/",
+  "telephone": "+56 9 8440 3763",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Armando Sanhueza #198",
+    "addressLocality": "Punta Arenas",
+    "addressRegion": "Magallanes",
+    "addressCountry": "CL"
+  },
+  "sameAs": [
+    "https://www.instagram.com/055_jiujitsu/"
+  ]
+}
+</script>
+
+<!-- Fonts: Oswald (títulos, reemplaza a la tipografía comercial urw-din-condensed) + Raleway (texto) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind (solo utilidades de layout, el diseño real vive en styles.css) -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Lucide icons -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a href="#inicio" class="logo">
+      <img src="assets/logo/logo.svg" alt="055 - Academia de Jiu-Jitsu Brasileño" class="logo-img">
+      <span class="logo-text">Academia de Jiujitsu Brasileño</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#programas">Clases</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#" id="nav-whatsapp" class="nav-cta" target="_blank" rel="noopener">
+        <i data-lucide="message-circle"></i> Escríbenos
+      </a>
+    </nav>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+      <i data-lucide="menu"></i>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio">
+  <!-- Imagen fija del hero (por ahora no hay video). Se genera en
+       script.js a partir de HERO_MEDIA — si más adelante consigues
+       videos, agrégalos ahí y el carrusel se activa solo. -->
+  <div class="hero-media" id="hero-media" aria-hidden="true"></div>
+  <div class="hero-tint"></div>
+  <div class="hero-overlay"></div>
+  <div class="belt-stripes" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+  <div class="hero-content reveal">
+    <p class="eyebrow">Jiu-Jitsu Brasileño · Punta Arenas</p>
+    <h1>Disciplina que se convierte en carácter</h1>
+    <p class="hero-sub">Clases de BJJ y grappling para niños, jóvenes y adultos, en un ambiente cercano, seguro y enfocado en tu progreso real sobre el tatami.</p>
+    <div class="hero-actions">
+      <a href="#" id="hero-whatsapp" class="btn btn-primary" target="_blank" rel="noopener">Agenda tu clase de prueba</a>
+      <a href="#programas" class="btn btn-outline">Ver programas</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOBRE NOSOTROS + TARJETAS ================= -->
+<section class="about" id="nosotros">
+  <div class="about-inner">
+
+    <div class="about-text reveal">
+      <p class="eyebrow">Sobre nosotros</p>
+      <h2>055 - Academia de Jiu-Jitsu Brasileño</h2>
+      <h5>Jiu-Jitsu para toda la familia</h5>
+      <p>Enseñamos <strong>Brazilian Jiu-Jitsu (Gi)</strong> y <strong>Grappling (No-Gi)</strong> en un ambiente cercano, seguro y enfocado en el progreso real de cada alumno, más allá de su edad o nivel.</p>
+      <p>Nuestros programas están pensados para <strong>niños, jóvenes, mujeres y hombres</strong>, e incluyen <strong>defensa personal, clases particulares y formación deportiva para los más pequeños</strong>.</p>
+      <p>Ya sea que entrenes por <strong>salud, defensa personal, competencia o simplemente por pasión</strong>, en 055 - Academia de Jiu-Jitsu Brasileño vas a encontrar un espacio para crecer, dentro y fuera del tatami.</p>
+      <a href="#" id="about-whatsapp" class="btn btn-primary" target="_blank" rel="noopener">Agenda tu clase de prueba</a>
+    </div>
+
+    <div class="about-cards" id="programas">
+
+      <div class="feature-card card-1 reveal">
+        <div class="feature-overlay"></div>
+        <div class="feature-content">
+          <h3>Horarios para todos</h3>
+          <p>Clases en la mañana, tarde y noche para que siempre encuentres tu horario.</p>
+          <a href="#horarios" class="feature-link">Ver horarios</a>
+        </div>
+      </div>
+
+      <div class="feature-card card-2 reveal">
+        <div class="feature-overlay"></div>
+        <div class="feature-content">
+          <h3>Clases para niños</h3>
+          <p>Programas de Jiu-Jitsu para niños y jóvenes, con foco en disciplina y respeto.</p>
+          <a href="#contacto" class="feature-link">Conoce el programa kids</a>
+        </div>
+      </div>
+
+      <div class="feature-card card-3 reveal">
+        <div class="feature-overlay"></div>
+        <div class="feature-content">
+          <h3>Instructores certificados</h3>
+          <p>Aprende con profesores con años de experiencia en la enseñanza y la competencia.</p>
+          <a href="#contacto" class="feature-link">Conoce a los instructores</a>
+        </div>
+      </div>
+
+      <div class="feature-card card-4 reveal">
+        <div class="feature-overlay"></div>
+        <div class="feature-content">
+          <h3>Precios accesibles</h3>
+          <p>Planes mensuales pensados para que puedas entrenar de forma constante.</p>
+          <a href="#contacto" class="feature-link">Ver planes</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= HORARIOS ================= -->
+<section class="schedule" id="horarios">
+  <div class="schedule-media" aria-hidden="true"></div>
+  <div class="schedule-tint"></div>
+  <div class="schedule-inner reveal">
+    <p class="eyebrow">Horarios</p>
+    <h2>Horario de atención</h2>
+
+    <div class="schedule-table">
+      <div class="schedule-row schedule-head">
+        <span>Día</span><span>Horario</span>
+      </div>
+      <div class="schedule-row">
+        <span>Lunes a Viernes</span><span>8:00 – 22:00</span>
+      </div>
+      <div class="schedule-row">
+        <span>Sábado</span><span>9:00 – 13:30</span>
+      </div>
+      <div class="schedule-row">
+        <span>Domingo</span><span>Cerrado</span>
+      </div>
+    </div>
+
+    <a href="#" id="schedule-whatsapp" class="btn btn-outline" target="_blank" rel="noopener">Consultar disponibilidad</a>
+  </div>
+</section>
+
+<!-- ================= RESEÑAS ================= -->
+<section class="reviews" id="resenas">
+  <div class="reviews-inner">
+    <p class="eyebrow">Reseñas</p>
+    <h2 class="reveal">Lo que dicen nuestros alumnos</h2>
+    <p class="section-sub reveal">Tú tambien puedes ser parte de la experiencia 055.</p>
+
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>“Excelente lugar para entrenar. El ambiente es muy profesional pero a la vez cercano, lo que facilita mucho el aprendizaje sin importar el nivel que tengas. Muy recomendada.”</p>
+        <span class="review-author">— Cesar Oyarzo Navarro</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>“La mejor academia de punta arenas, aca se ve bastante nivel de lucha y tecnica a comparación de otras, un ambiente bastante agradable, 100% recomendado”</p>
+        <span class="review-author">— Mateo Riquelme</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>“Excelente lugar en la ciudad de punta arenas, donde puedes olvidar la rutina del día a día. En la cual prácticas Jiu-jitsu... Junto a excelentes personas y guiados por el profe Mateo, quien es uno de los mejores representantes en la disciplina.”</p>
+        <span class="review-author">— Hector Pulgar</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer" id="contacto">
+  <div class="footer-inner">
+
+    <div class="footer-col">
+      <img src="assets/logo/logo.svg" alt="055 - Academia de Jiu-Jitsu Brasileño" class="logo-img footer-logo">
+      <address>Armando Sanhueza #198, Punta Arenas</address>
+      <p>WhatsApp — <a href="#" id="footer-whatsapp-link" target="_blank" rel="noopener">+56 9 8440 3763</a></p>
+      <p>Email — <a href="mailto:contacto@tuacademia.cl">[contacto@tuacademia.cl]</a></p>
+      <span class="copyright">© 2026 055 - Academia de Jiu-Jitsu Brasileño — Punta Arenas, Chile - Todos los derechos reservados</span>
+    </div>
+
+    <div class="footer-col">
+      <h5>Horarios</h5>
+      <a href="#horarios">Lun a Vie — 8:00 a 22:00</a>
+      <a href="#horarios">Sábado — 9:00 a 13:30</a>
+      <a href="#horarios">Ver horario completo</a>
+    </div>
+
+    <div class="footer-col">
+      <h5>Clases y grupos</h5>
+      <a href="#programas">Clases particulares</a>
+      <a href="#programas">Clases grupales</a>
+      <a href="#programas">Programa kids</a>
+      <a href="#" id="footer-whatsapp-consulta" target="_blank" rel="noopener">Consultar cupos por WhatsApp</a>
+    </div>
+
+    <div class="footer-col footer-social">
+      <h5>Síguenos</h5>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/055_jiujitsu/" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+      </div>
+      <a href="#" id="footer-whatsapp-btn" class="btn btn-primary btn-small" target="_blank" rel="noopener">
+        <i data-lucide="message-circle"></i> Agenda tu clase
+      </a>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ================= WHATSAPP FLOTANTE ================= -->
+<a href="#" id="whatsapp-float" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <i data-lucide="message-circle"></i>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
